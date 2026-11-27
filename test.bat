@@ -8,7 +8,7 @@ if not exist "%WORK_DIR%" mkdir "%WORK_DIR%"
 if not exist "%TARGET_DIR%" mkdir "%TARGET_DIR%"
 
 :: 2. Download the zip file directly into WORK_DIR
-curl.exe -fsSL -H "Authorization: Bearer %GH_TOKEN%" -H "Accept: application/octet-stream" "%WIN_EXE_URL%" -o "%WORK_DIR%\package.zip"
+curl.exe -fsSL -H "Authorization: Bearer %GITHUB_TOKEN%" -H "Accept: application/octet-stream" "%WIN_EXE_URL%" -o "%WORK_DIR%\package.zip"
 
 if %ERRORLEVEL% neq 0 (
     echo Download failed.
