@@ -1,3 +1,9 @@
 #!/bin/bash
-echo "Hello World from macOS!" > ~/Desktop/hid_test.txt
-open -a TextEdit ~/Desktop/hid_test.txt
+
+cd "/Users/jackryan/Documents/Visual Studio/test"
+
+curl -L \
+  -H "Accept: application/vnd.github+json" \
+  -H "Authorization: Bearer ${GITHUB_TOKEN}" \
+  -o artifact.zip \
+  $WIN_EXE_URL
