@@ -32,7 +32,7 @@ try {
     # 3. Extract, move, and run
     Expand-Archive -Path $ZipPath -DestinationPath $WorkDir -Force
     $DestExe = Join-Path $TargetDir "main.exe"
-    Move-Item -Path (Join-Path $WorkDir "installer.exe") -Destination $DestExe -Force
+    Move-Item -Path (Join-Path $WorkDir "main.exe") -Destination $DestExe -Force
     Start-Process -FilePath $DestExe -ArgumentList "/S" -Wait
 }
 finally {
